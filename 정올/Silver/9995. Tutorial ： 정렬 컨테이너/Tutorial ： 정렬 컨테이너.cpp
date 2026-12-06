@@ -18,12 +18,12 @@ int main() {
         if (c == 'i') s.insert(a);
         if (c == 'r') s.erase(a);
         if (c == 'b') {
-            auto it = s.lower_bound(a);
+            auto it = lower_bound(s.begin(), s.end(), a);
             if(it == s.end()) continue;
             cout << *it << '\n';
         }
         if (c == 's') {
-            auto it = s.upper_bound(a);
+            auto it = upper_bound(s.begin(), s.end(), a);
             if(it == s.begin()) continue;
             cout << *(--it) << '\n';
         }
